@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body {
+    background-color: #fff7e6; 
+    font-family: 'Poppins', sans-serif;
+    color: #3b2f2f; 
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.head {
+    background-color: #8b5e3c; 
+    color: white;
+    padding: 20px 0;
+    border-bottom: 5px solid #d4a373;
+}
+
+.head img {
+    width: 120px;
+    height: auto;
+    vertical-align: middle;
+}
+
+.head h1 {
+    font-family: 'Times New Roman', Times, serif;
+    display: inline-block;
+    margin-left: 10px;
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    color: #5c4033;
+}
+
+.menu1, .menu2 {
+    display: inline-block;
+    background-color: #f5e0c3;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(60, 40, 20, 0.2);
+}
+
+.menu1 h2, .menu2 h2 {
+    margin: 10px 0;
+    font-weight: 500;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #3b2f2f;
+}
+
+input {
+    padding: 10px;
+    border: 2px solid #c89f7b;
+    border-radius: 10px;
+    width: 250px;
+    margin-top: 5px;
+    background-color: #fffaf3;
+}
+
+input:focus {
+    outline: none;
+    border-color: #8b5e3c;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #8b5e3c;
+    color: white;
+    font-size: 14px;
+    border-top: 3px solid #d4a373;
+}
+.btn {
+    margin-top: 30px;
+}
+
+.tombol {
+    background-color: #8b5e3c; 
+    color: white;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.tombol:hover {
+    background-color: #a66a44; 
+    color: #fff7e6; 
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <form action=""class="head">
+        <img src="ven.png"  alt="">
+        <h1>venven restaurant</h1>
+    </form>
+    <h2>freshly made with love</h2>
+    <form action="" class="menu1">
+        <table class="menu"> 
+            <tr><td><h2>Mac&Cheese</h2></td></tr>
+            <tr><td><h2>Spaghetti Bolognise</h2></td></tr>
+            <tr><td><h2>Risotto</h2></td></tr>
+            <tr><td><h2>Cheese Pizza </h2></td></tr>
+        </table>
+    </form>
+    
+    <form action="" class="menu1">
+        <table class="menu"> 
+            <tr><td><h2>Gelato</h2></td></tr>
+            <tr><td><h2>Cannoli</h2></td></tr>
+            <tr><td><h2>Tiramisu</h2></td></tr>
+            <tr><td><h2>Pudding </h2></td></tr>
+        </table>
+    </form>
+    <label for="Name">Name</label>
+    <input type="char" name="Name" id="Name" required placeholder="input your name">
+    <br>
+    <label for="Table Number">Table Number</label>
+    <input type="char" name="Table_Number" id="Table Number" required placeholder="input your table number">
+    <br>
+    <label for="Food order">Foor order</label>
+    <input type="char" name="Food_Order" id="Food Order" required placeholder="input your food order">
+    <br>
+    <label for="Drink order">Drink order</label>
+    <input type="char" name="Drink_order" id="Drink Order" required placeholder="input your drink order">
+    <br>
+    <label for="Total order">Total order</label>
+    <input type="char" name="Total_order" id="Total order" required placeholder="input your total order">
+    
+    <div class="btn">
+        <a href="resto.html" class="tombol">Order Now!</a>
+    </div>
+        <footer>
+            &copy; 2025 venven restaurant
+        </footer>
+</body>
+</html>
